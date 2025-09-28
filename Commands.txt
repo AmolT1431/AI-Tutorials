@@ -1,0 +1,10 @@
+python -m venv ai-env
+.\ai-env\Scripts\Activate
+
+
+which python   # Linux/macOS
+where python   # Windows
+
+
+pip freeze > requirements.txt
+pip install -r requirements.txt
